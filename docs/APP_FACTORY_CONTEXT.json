@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "branch": "main",
+      "commit_date": "2026-12-03T23:27:44Z",
+      "purpose": "Master, Golden e policy",
+      "repository": "riccardopinato/App-Factory-Core",
+      "sha": "814302aedbe1c2de8b7890b7a901ecb7211ef47e"
+    },
+    {
+      "branch": "main",
+      "commit_date": "2026-11-29T17:02:59Z",
+      "purpose": "Idee, capability e donor",
+      "repository": "riccardopinato/Idee-app-Archivi-riferimenti",
+      "sha": "11f15cc7cf3c2997dda6dcfd53ae038e4703cf6c"
+    }
+  ]
+}
